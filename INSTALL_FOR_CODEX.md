@@ -16,7 +16,7 @@
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-windows.ps1
 ```
 
-可选 `-Version 0.1.17` 固定版本、`-Destination D:\VideoMagicMix-0.1.17` 指定不存在的目录、`-NoLaunch` 只安装。默认放在 `%LOCALAPPDATA%\Programs\VideoMagicMix-版本`。已有目录会停止，绝不删除或覆盖旧版。脚本创建桌面快捷方式。
+可选 `-Version 0.1.18` 固定版本、`-Destination D:\VideoMagicMix-0.1.18` 指定不存在的目录、`-NoLaunch` 只安装。默认放在 `%LOCALAPPDATA%\Programs\VideoMagicMix-版本`。已有目录会停止，绝不删除或覆盖旧版。脚本创建桌面快捷方式。
 
 也可下载同一 Release 的 Setup EXE，使用安装向导。不默认进行系统级静默安装。
 
